@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vinícius Silva Lopes | Desenvolvedor Full-Stack</title>
+  <meta name="description" content="Portfólio de Vinícius Silva Lopes, estudante de Desenvolvimento de Software Multiplataforma na FATEC São José dos Campos.">
+  <meta name="theme-color" content="#120E0B">
+  <meta property="og:title" content="Vinícius Silva Lopes | Desenvolvedor Full-Stack">
+  <meta property="og:description" content="Projetos, currículo e certificados de Vinícius Silva Lopes.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo" data-i18n="nav.skip">Pular para o conteúdo</a>
+
+  <header class="header">
+    <div class="header__inner">
+      <a class="brand" href="#intro" aria-label="Vinícius Silva Lopes">
+        <span class="brand__mark">›</span>
+        <span class="brand__name">Vinícius Silva Lopes</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#curriculo" data-i18n="nav.resume">Currículo</a>
+        <a href="#projetos" data-i18n="nav.projects">Projetos</a>
+        <a href="#habilidades" data-i18n="nav.skills">Habilidades</a>
+        <a href="#trabalhos" data-i18n="nav.documents">Trabalhos</a>
+        <a href="#certificados" data-i18n="nav.certificates">Certificados</a>
+        <a href="#eventos" data-i18n="nav.events">Eventos</a>
+        <a href="#contato" data-i18n="nav.contact">Contato</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <button type="button" class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="menu-btn" id="menu-btn" aria-controls="nav" aria-expanded="false">
+          <span class="menu-btn__bar"></span>
+          <span class="menu-btn__bar"></span>
+          <span class="sr-only" data-i18n="nav.menu">Abrir menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="intro" id="intro">
+      <div class="container intro__grid">
+        <div class="intro__text">
+          <p class="kicker" data-i18n="intro.kicker">Desenvolvedor Full-Stack</p>
+          <h1 class="intro__name">Vinícius<br>Silva Lopes</h1>
+          <p class="intro__lead" data-i18n="intro.lead">Sou desenvolvedor full-stack e estudante de Desenvolvimento de Software Multiplataforma. Gosto de construir a aplicação inteira, da modelagem do banco de dados à interface, e hoje trabalho principalmente com Java, TypeScript e Python. Estou em busca de um estágio em desenvolvimento de software.</p>
+
+          <dl class="facts" id="intro-facts"></dl>
+
+          <div class="intro__cta">
+            <a class="btn btn--primary" href="#projetos" data-i18n="intro.ctaProjects">Ver projetos</a>
+            <a class="btn btn--ghost" id="intro-cv" href="assets/cv/curriculo-vinicius-silva-lopes.pdf" download>Baixar currículo</a>
+          </div>
+        </div>
+
+        <aside class="intro__side">
+          <figure class="photo">
+            <img id="profile-photo" src="assets/img/foto-perfil.webp" alt="Foto de Vinícius Silva Lopes" width="360" height="420">
+          </figure>
+          <div class="interests">
+            <p class="interests__title" data-i18n="intro.interestsTitle">Áreas de interesse</p>
+            <ul class="interests__list" id="intro-interests"></ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="curriculo">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__index">01</p>
+          <h2 class="section__title" data-i18n="resume.title">Currículo</h2>
+          <p class="section__sub" data-i18n="resume.subtitle">Formação, experiência e cursos, do mais recente ao mais antigo.</p>
+        </header>
+
+        <div class="resume">
+          <div class="resume__main">
+            <h3 class="block-title" data-i18n="resume.educationTitle">Formação acadêmica</h3>
+            <ol class="timeline" id="resume-education"></ol>
+
+            <h3 class="block-title" data-i18n="resume.experienceTitle">Experiência</h3>
+            <ol class="timeline" id="resume-experience"></ol>
+          </div>
+
+          <div class="resume__side">
+            <div class="panel">
+              <h3 class="block-title" data-i18n="resume.download">Baixar currículo</h3>
+              <div class="downloads">
+                <a class="download" id="cv-pt" href="assets/cv/curriculo-vinicius-silva-lopes.pdf" download>
+                  <span class="download__lang">PT</span>
+                  <span data-i18n="resume.downloadPt">Português (PDF)</span>
+                </a>
+                <a class="download" id="cv-en" href="assets/cv/resume-vinicius-silva-lopes.pdf" download>
+                  <span class="download__lang">EN</span>
+                  <span data-i18n="resume.downloadEn">Inglês (PDF)</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="panel">
+              <h3 class="block-title" data-i18n="resume.coursesTitle">Cursos complementares</h3>
+              <ul class="courses" id="resume-courses"></ul>
+            </div>
+
+            <div class="panel">
+              <h3 class="block-title" data-i18n="resume.languagesTitle">Idiomas</h3>
+              <ul class="languages" id="resume-languages"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="projetos">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__index">02</p>
+          <h2 class="section__title" data-i18n="projects.title">Projetos</h2>
+          <p class="section__sub" data-i18n="projects.subtitle">Os três primeiros foram feitos para parceiros reais da FATEC. Clique em um projeto para ver problema, solução, desafios e resultados.</p>
+        </header>
+
+        <div class="filters" id="project-filters" role="group" aria-label="Filtrar projetos">
+          <button type="button" class="filter is-active" data-filter="all" data-i18n="projects.filters.all">Todos</button>
+          <button type="button" class="filter" data-filter="partner" data-i18n="projects.filters.partner">Parceiros reais</button>
+          <button type="button" class="filter" data-filter="academic" data-i18n="projects.filters.academic">Disciplinas</button>
+        </div>
+
+        <div class="projects" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="habilidades">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__index">03</p>
+          <h2 class="section__title" data-i18n="skills.title">Habilidades</h2>
+          <p class="section__sub" data-i18n="skills.subtitle">O que uso nos projetos e onde cada habilidade comportamental aparece na prática.</p>
+        </header>
+
+        <div class="skills">
+          <div class="skills__block">
+            <h3 class="block-title" data-i18n="skills.hardTitle">Técnicas</h3>
+            <div class="skill-groups" id="skills-hard"></div>
+          </div>
+          <div class="skills__block">
+            <h3 class="block-title" data-i18n="skills.softTitle">Comportamentais</h3>
+            <ul class="soft" id="skills-soft"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="trabalhos">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__index">04</p>
+          <h2 class="section__title" data-i18n="documents.title">Trabalhos acadêmicos</h2>
+          <p class="section__sub" data-i18n="documents.subtitle">TCC, relatórios técnicos e documentação produzidos nos projetos.</p>
+        </header>
+        <ul class="docs" id="documents-list"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="certificados">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__index">05</p>
+          <h2 class="section__title" data-i18n="certificates.title">Certificados</h2>
+          <p class="section__sub" data-i18n="certificates.subtitle">Clique no certificado para abrir o PDF.</p>
+        </header>
+        <div class="certs" id="certificates-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="eventos">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__index">06</p>
+          <h2 class="section__title" data-i18n="events.title">Eventos e atividades extracurriculares</h2>
+          <p class="section__sub" data-i18n="events.subtitle">Competições e atividades fora da sala de aula.</p>
+        </header>
+        <ol class="events" id="events-list"></ol>
+      </div>
+    </section>
+
+    <section class="section contact" id="contato">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__index">07</p>
+          <h2 class="section__title" data-i18n="contact.title">Contato</h2>
+          <p class="section__sub" data-i18n="contact.subtitle">Aberto a oportunidades de estágio e a conversar sobre projetos.</p>
+        </header>
+        <ul class="contact__list" id="contact-list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <img class="footer__fox" src="assets/img/fox.svg" alt="" width="40" height="73">
+      <p>&copy; <span id="year"></span> Vinícius Silva Lopes. <span data-i18n="footer.rights">Feito com HTML, CSS e JavaScript.</span></p>
+      <a href="#intro" data-i18n="footer.top">Voltar ao topo</a>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="project-modal" aria-labelledby="modal-title">
+    <div class="modal__inner" id="modal-content"></div>
+  </dialog>
+
+  <noscript>
+    <p class="noscript">Ative o JavaScript para ver o conteúdo do portfólio. / Please enable JavaScript to view this portfolio.</p>
+  </noscript>
+
+  <script src="content/data.js"></script>
+  <script src="content/pt.js"></script>
+  <script src="content/en.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
