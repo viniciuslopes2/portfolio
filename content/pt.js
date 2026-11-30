@@ -62,7 +62,7 @@ window.CONTENT.pt = {
 
   projects: {
     title: "Projetos",
-    subtitle: "Os três primeiros foram feitos para parceiros reais da FATEC. Clique em um projeto para ver problema, solução, desafios e resultados.",
+    subtitle: "Os três primeiros foram feitos para parceiros reais da FATEC. Clique em um projeto para ver problema, solução, desafios, resultados e a minha contribuição.",
     filtersLabel: "Filtrar projetos",
     filters: { all: "Todos", partner: "Parceiros reais", academic: "Disciplinas" },
     groupLabel: { partner: "Parceiro", academic: "Disciplina" },
@@ -77,6 +77,9 @@ window.CONTENT.pt = {
       results: "Resultados obtidos",
       repo: "Repositório",
       video: "Vídeo da entrega final",
+      hardSkills: "Hard skills aplicadas",
+      contribution: "Minha contribuição",
+      cardSoft: "Soft skills",
       close: "Fechar",
       prev: "Imagem anterior",
       next: "Próxima imagem"
@@ -96,12 +99,20 @@ window.CONTENT.pt = {
         results: [
           "9 user stories entregues nas 3 sprints.",
           "Documentação de arquitetura, manual do usuário e rotas da API publicados no repositório."
-        ]
+        ],
+        hardSkills: [
+          { name: "Gestão ágil com Scrum e Jira", detail: "Planejamento de 3 sprints de 3 semanas, backlog no Jira e DoR e DoD para cada história." },
+          { name: "Arquitetura de microsserviços", detail: "Serviços separados por domínio (usuários, frota e operações) atrás de um API Gateway com JWT, documentados em C4 e ADRs." },
+          { name: "Java, Spring Boot, React e TypeScript", detail: "Acompanhamento técnico das entregas do back-end e do front-end ao longo das sprints." },
+          { name: "Git e GitHub", detail: "Fluxo de Pull Requests em que cada mudança precisava da aprovação de dois membros antes de entrar." }
+        ],
+        contribution: "Foi a minha primeira vez como Scrum Master, e a liderança veio na prática. Logo no começo, mantive uma comunicação clara no backlog sobre o que o cliente não queria, como premiar motoristas ou mostrar custos, e o time não perdeu tempo com isso. Com organização nas cerimônias e nos impedimentos, as 9 histórias saíram dentro das 3 sprints.",
+        softTags: ["Liderança", "Comunicação", "Organização"]
       },
       akaer: {
         name: "Plataforma de Normas Aeronáuticas",
         summary: "Plataforma web para a AKAER centralizar, versionar e correlacionar normas técnicas aeronáuticas.",
-        role: "Desenvolvedor em um time de 5 pessoas. Desenvolvi o fluxo de solicitação de normas com permissões por perfil e participei da modelagem relacional (diagrama ER, views, procedures e triggers).",
+        role: "Desenvolvedor em um time de 5 pessoas.",
         problem: "As normas técnicas usadas pela empresa ficavam dispersas, o que dificultava a busca, o controle de versões e a rastreabilidade nos processos de conformidade regulatória.",
         solution: "Sistema que centraliza as normas com o arquivo original anexado, histórico de versões e normas correlacionadas, filtros por órgão, categoria e palavra-chave, sugestão de novas normas e níveis de acesso para consultor, supervisor e administrador.",
         method: "Scrum em 3 sprints com backlog priorizado, DoR e DoD definidos e protótipo no Figma validado antes do desenvolvimento.",
@@ -112,7 +123,15 @@ window.CONTENT.pt = {
         results: [
           "11 user stories (67 pontos) entregues nas 3 sprints.",
           "Backlog, cenários, DoR, DoD e modelo de dados documentados no repositório."
-        ]
+        ],
+        hardSkills: [
+          { name: "Next.js, React e TypeScript", detail: "Construção das telas e do fluxo de solicitação de normas." },
+          { name: "Supabase e PostgreSQL", detail: "Persistência dos dados e controle de acesso por perfil: consultor, supervisor e administrador." },
+          { name: "Modelagem relacional", detail: "Diagrama ER, views, procedures e triggers para versões e correlações entre normas." },
+          { name: "Prototipação no Figma", detail: "Telas desenhadas e validadas antes de começar o desenvolvimento." }
+        ],
+        contribution: "Fiquei com o fluxo de solicitação de normas. O envio das normas e a confidencialidade que o sistema precisava ter eram novidade para o time, e a resolução de problemas começou por uma boa comunicação com o cliente, entendendo o que ele esperava antes de programar. No trabalho em equipe, alinhei a minha parte com a dos colegas a cada sprint para tudo funcionar junto.",
+        softTags: ["Comunicação", "Resolução de problemas", "Trabalho em equipe"]
       },
       censo: {
         name: "Análise do Censo de São José dos Campos",
@@ -128,7 +147,14 @@ window.CONTENT.pt = {
         results: [
           "Painéis de população por sexo, densidade demográfica, população residente, faixa etária, trânsito, serviços, alfabetização e envelhecimento.",
           "Manual do usuário publicado junto com o projeto."
-        ]
+        ],
+        hardSkills: [
+          { name: "Python e Pandas", detail: "Limpeza e cruzamento das bases do IBGE de 2010 e 2022, que tinham formatos diferentes." },
+          { name: "Visualização de dados", detail: "Gráficos com Plotly e Streamlit e mapas com Folium, GeoPandas e GeoJSON." },
+          { name: "Desenvolvimento web", detail: "Site em HTML e CSS, com Flask, MySQL e AWS." }
+        ],
+        contribution: "Foi o meu primeiro projeto na FATEC e o meu primeiro contato com Scrum, o que pediu adaptabilidade. Fui pegando o ritmo das sprints no trabalho em equipe e ajudei na comunicação dos dados do IBGE, deixando tudo fácil de entender para quem não é da área.",
+        softTags: ["Adaptabilidade", "Trabalho em equipe", "Comunicação"]
       },
       text2sql: {
         name: "Assistente de Estoque (Text-to-SQL)",
@@ -144,7 +170,15 @@ window.CONTENT.pt = {
         results: [
           "Prompts do agente otimizados com o GEPA e salvos para reuso.",
           "Comando de avaliação que compara o resultado do SQL gerado com o gabarito, mesmo quando a query é escrita de outra forma."
-        ]
+        ],
+        hardSkills: [
+          { name: "LLMs com DSPy", detail: "Agente com Chain of Thought que gera SQL e prompts otimizados com o GEPA." },
+          { name: "APIs com FastAPI", detail: "Serviço separado que executa as consultas, com comunicação por HTTP com o bot." },
+          { name: "Segurança em SQL", detail: "Validação que aceita só SELECT e testa cada consulta em um SQLite em memória antes de executar." },
+          { name: "Voz e mensageria", detail: "Transcrição com Whisper e bot de Telegram com pyTelegramBotAPI." }
+        ],
+        contribution: "Com organização, construí o projeto em etapas, testando cada parte antes de juntar tudo. Quando vi que o modelo às vezes errava as consultas, entrou a resolução de problemas: criei uma validação que barra o erro antes de chegar ao banco. Foi um aprendizado contínuo: DSPy, GEPA e Whisper eu aprendi no caminho.",
+        softTags: ["Organização", "Resolução de problemas", "Aprendizado contínuo"]
       },
       autobots: {
         name: "AutoBots: API de Gestão de Clientes",
@@ -159,7 +193,14 @@ window.CONTENT.pt = {
         results: [
           "4 recursos com CRUD completo, testados no Insomnia.",
           "Respostas navegáveis por links próprios e de coleção."
-        ]
+        ],
+        hardSkills: [
+          { name: "Java e Spring Boot", detail: "Controladores REST e persistência com JPA em banco H2." },
+          { name: "REST e HATEOAS", detail: "Os quatro níveis do Richardson Maturity Model, com links gerados pelo Spring HATEOAS." },
+          { name: "Testes de API", detail: "Cada endpoint testado manualmente no Insomnia, com build pelo Maven." }
+        ],
+        contribution: "Antes de mexer no código do professor, tive a adaptabilidade de entender o padrão que ele seguia e manter a mesma estrutura. Com uma tomada de decisão simples em alguns pontos, os quatro recursos ficaram consistentes e fáceis de testar.",
+        softTags: ["Adaptabilidade", "Tomada de decisão"]
       },
       bdnr: {
         name: "Mercado Livre em quatro bancos NoSQL",
@@ -173,14 +214,21 @@ window.CONTENT.pt = {
         ],
         results: [
           "4 repositórios, um por banco, que permitem comparar como o mesmo domínio fica em cada modelo."
-        ]
+        ],
+        hardSkills: [
+          { name: "Modelagem NoSQL", detail: "Documentos, chave-valor, colunar e grafos aplicados ao mesmo domínio." },
+          { name: "Python com drivers de banco", detail: "pymongo, redis, cassandra-driver e neo4j, um para cada exercício." },
+          { name: "Bancos em nuvem", detail: "MongoDB Atlas, DataStax Astra e Neo4j AuraDB." }
+        ],
+        contribution: "Por organização, mantive o mesmo sistema nos quatro exercícios e troquei só o banco. Assim ficou fácil comparar os modelos, e o aprendizado contínuo de cada banco novo foi mais rápido.",
+        softTags: ["Organização", "Aprendizado contínuo"]
       }
     }
   },
 
   skills: {
     title: "Habilidades",
-    subtitle: "O que uso nos projetos e onde cada habilidade comportamental aparece na prática.",
+    subtitle: "Visão geral das minhas habilidades. Em Projetos, cada um detalha as hard skills aplicadas e a minha contribuição para o resultado.",
     hardTitle: "Técnicas",
     softTitle: "Comportamentais",
     groups: { languages: "Linguagens", frameworks: "Frameworks e bibliotecas", databases: "Bancos de dados", tools: "Ferramentas e plataformas" },

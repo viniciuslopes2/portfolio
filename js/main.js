@@ -288,6 +288,20 @@
         detailBlock(labels.challenges, bulletList(info.challenges)),
         detailBlock(labels.results, bulletList(info.results))
       ]),
+      el("section", { class: "skills-detail contribution" }, [
+        el("h3", { class: "detail__title", text: labels.contribution }),
+        el("p", { class: "contribution__text", text: info.contribution }),
+        el("p", { class: "contribution__tags", text: `${labels.cardSoft}: ${info.softTags.join(" · ")}` })
+      ]),
+      el("section", { class: "skills-detail" }, [
+        el("h3", { class: "detail__title", text: labels.hardSkills }),
+        el("ul", { class: "hard-list" }, info.hardSkills.map((skill) =>
+          el("li", { class: "hard-list__item" }, [
+            el("p", { class: "hard-list__name", text: skill.name }),
+            el("p", { class: "hard-list__detail", text: skill.detail })
+          ])
+        ))
+      ]),
       el("div", { class: "modal__links" }, links)
     ]);
 

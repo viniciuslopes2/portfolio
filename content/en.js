@@ -62,7 +62,7 @@ window.CONTENT.en = {
 
   projects: {
     title: "Projects",
-    subtitle: "The first three were built for real FATEC partners. Click a project to see the problem, solution, challenges and results.",
+    subtitle: "The first three were built for real FATEC partners. Click a project to see the problem, solution, challenges, results and my contribution.",
     filtersLabel: "Filter projects",
     filters: { all: "All", partner: "Real partners", academic: "Coursework" },
     groupLabel: { partner: "Partner", academic: "Course" },
@@ -77,6 +77,9 @@ window.CONTENT.en = {
       results: "Results",
       repo: "Repository",
       video: "Final delivery video",
+      hardSkills: "Hard skills applied",
+      contribution: "My contribution",
+      cardSoft: "Soft skills",
       close: "Close",
       prev: "Previous image",
       next: "Next image"
@@ -96,12 +99,20 @@ window.CONTENT.en = {
         results: [
           "9 user stories delivered across 3 sprints.",
           "Architecture documentation, user manual and API routes published in the repository."
-        ]
+        ],
+        hardSkills: [
+          { name: "Agile management with Scrum and Jira", detail: "Planning 3 three-week sprints, the Jira backlog, and a DoR and DoD for every story." },
+          { name: "Microservice architecture", detail: "Domain services (users, fleet and operations) behind an API gateway with JWT, documented with C4 and ADRs." },
+          { name: "Java, Spring Boot, React and TypeScript", detail: "Technical follow-up of back-end and front-end deliveries across the sprints." },
+          { name: "Git and GitHub", detail: "Pull request flow where every change needed approval from two members before merging." }
+        ],
+        contribution: "It was my first time as Scrum Master, and leadership came through practice. Early on, I kept clear communication in the backlog about what the client did not want, like rewarding drivers or showing costs, so the team did not waste time on it. With organization around the ceremonies and blockers, the 9 stories shipped within the 3 sprints.",
+        softTags: ["Leadership", "Communication", "Organization"]
       },
       akaer: {
         name: "Aeronautical Standards Platform",
         summary: "Web platform for AKAER to centralize, version and correlate aeronautical technical standards.",
-        role: "Developer in a 5-person team. I built the standards request flow with role-based permissions and took part in the relational modeling (ER diagram, views, procedures and triggers).",
+        role: "Developer in a 5-person team.",
         problem: "The technical standards used by the company were scattered, which made searching, version control and traceability hard in regulatory compliance work.",
         solution: "System that centralizes standards with the original file attached, version history and related standards, filters by agency, category and keyword, suggestions for new standards, and access levels for consultants, supervisors and admins.",
         method: "Scrum in 3 sprints with a prioritized backlog, defined DoR and DoD, and a Figma prototype validated before development.",
@@ -112,7 +123,15 @@ window.CONTENT.en = {
         results: [
           "11 user stories (67 story points) delivered across 3 sprints.",
           "Backlog, scenarios, DoR, DoD and data model documented in the repository."
-        ]
+        ],
+        hardSkills: [
+          { name: "Next.js, React and TypeScript", detail: "Building the screens and the standards request flow." },
+          { name: "Supabase and PostgreSQL", detail: "Data persistence and role-based access for consultants, supervisors and admins." },
+          { name: "Relational modeling", detail: "ER diagram, views, procedures and triggers for standard versions and relationships." },
+          { name: "Prototyping in Figma", detail: "Screens designed and validated before development started." }
+        ],
+        contribution: "I owned the standards request flow. Submitting standards and the confidentiality the system needed were new to the team, and problem solving here started with good communication with the client, understanding what they expected before coding. Through teamwork, I lined up my part with my teammates' every sprint so everything worked together.",
+        softTags: ["Communication", "Problem solving", "Teamwork"]
       },
       censo: {
         name: "São José dos Campos Census Analysis",
@@ -128,7 +147,14 @@ window.CONTENT.en = {
         results: [
           "Dashboards on population by sex, density, resident population, age groups, traffic, services, literacy and aging.",
           "User manual published with the project."
-        ]
+        ],
+        hardSkills: [
+          { name: "Python and Pandas", detail: "Cleaning and joining IBGE datasets from 2010 and 2022, which had different formats." },
+          { name: "Data visualization", detail: "Charts with Plotly and Streamlit, and maps with Folium, GeoPandas and GeoJSON." },
+          { name: "Web development", detail: "Website in HTML and CSS, with Flask, MySQL and AWS." }
+        ],
+        contribution: "It was my first project at FATEC and my first contact with Scrum, which called for adaptability. I picked up the sprint pace through teamwork and helped with the communication of the IBGE data, making it easy to understand for non-technical people.",
+        softTags: ["Adaptability", "Teamwork", "Communication"]
       },
       text2sql: {
         name: "Inventory Assistant (Text-to-SQL)",
@@ -144,7 +170,15 @@ window.CONTENT.en = {
         results: [
           "Agent prompts optimized with GEPA and saved for reuse.",
           "Evaluation command that compares the generated query's result with the expected one, even when the SQL is written differently."
-        ]
+        ],
+        hardSkills: [
+          { name: "LLMs with DSPy", detail: "Chain of Thought agent that writes SQL, with prompts optimized by GEPA." },
+          { name: "APIs with FastAPI", detail: "Separate service that runs the queries and talks to the bot over HTTP." },
+          { name: "SQL safety", detail: "Validation that only accepts SELECT and tests each query on an in-memory SQLite database before running it." },
+          { name: "Voice and messaging", detail: "Transcription with Whisper and a Telegram bot with pyTelegramBotAPI." }
+        ],
+        contribution: "With organization, I built the project in steps, testing each part before putting it all together. When I saw the model sometimes got queries wrong, my problem solving led to a validation that stops the error before it reaches the database. It was continuous learning: I picked up DSPy, GEPA and Whisper along the way.",
+        softTags: ["Organization", "Problem solving", "Continuous learning"]
       },
       autobots: {
         name: "AutoBots: Customer Management API",
@@ -159,7 +193,14 @@ window.CONTENT.en = {
         results: [
           "4 resources with full CRUD, tested in Insomnia.",
           "Responses navigable through self and collection links."
-        ]
+        ],
+        hardSkills: [
+          { name: "Java and Spring Boot", detail: "REST controllers and persistence with JPA on an H2 database." },
+          { name: "REST and HATEOAS", detail: "All four levels of the Richardson Maturity Model, with links generated by Spring HATEOAS." },
+          { name: "API testing", detail: "Every endpoint tested manually in Insomnia, built with Maven." }
+        ],
+        contribution: "Before touching the professor's code, I showed adaptability by learning the pattern it followed and keeping the same structure. A bit of simple decision making in a few spots made the four resources consistent and easy to test.",
+        softTags: ["Adaptability", "Decision making"]
       },
       bdnr: {
         name: "Marketplace on four NoSQL databases",
@@ -173,14 +214,21 @@ window.CONTENT.en = {
         ],
         results: [
           "4 repositories, one per database, making it easy to compare how the same domain looks in each model."
-        ]
+        ],
+        hardSkills: [
+          { name: "NoSQL modeling", detail: "Documents, key-value, wide-column and graphs applied to the same domain." },
+          { name: "Python with database drivers", detail: "pymongo, redis, cassandra-driver and neo4j, one per exercise." },
+          { name: "Cloud databases", detail: "MongoDB Atlas, DataStax Astra and Neo4j AuraDB." }
+        ],
+        contribution: "For organization, I kept the same system across the four exercises and only swapped the database. That made it easy to compare the models, and the continuous learning of each new database went faster.",
+        softTags: ["Organization", "Continuous learning"]
       }
     }
   },
 
   skills: {
     title: "Skills",
-    subtitle: "What I use in my projects, and where each soft skill shows up in practice.",
+    subtitle: "An overview of my skills. In Projects, each one details the hard skills applied and my contribution to the outcome.",
     hardTitle: "Technical",
     softTitle: "Soft skills",
     groups: { languages: "Languages", frameworks: "Frameworks and libraries", databases: "Databases", tools: "Tools and platforms" },

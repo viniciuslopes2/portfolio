@@ -1417,6 +1417,51 @@ a.cert:hover {
   gap: 8px;
 }
 
+.skills-detail {
+  display: grid;
+  gap: 14px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.hard-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.hard-list__item {
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+
+.hard-list__name {
+  font-weight: 800;
+  font-size: 15px;
+  color: var(--text);
+}
+
+.hard-list__detail {
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.contribution__text {
+  max-width: 72ch;
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--text);
+}
+
+.contribution__tags {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--muted);
+}
+
 .modal__links {
   display: flex;
   flex-wrap: wrap;
@@ -1533,6 +1578,7 @@ a.cert:hover {
   .certs,
   .events,
   .soft,
+  .hard-list,
   .modal__grid {
     grid-template-columns: 1fr;
   }
