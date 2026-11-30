@@ -78,8 +78,12 @@ window.CONTENT.en = {
       repo: "Repository",
       video: "Final delivery video",
       hardSkills: "Hard skills applied",
+      timeline: "Semester timeline",
+      timelineDid: "What I did",
+      timelineHappened: "What happened",
+      timelineResult: "Result",
       contribution: "My contribution",
-      cardSoft: "Soft skills",
+      softSkills: "Soft skills developed",
       close: "Close",
       prev: "Previous image",
       next: "Next image"
@@ -107,7 +111,17 @@ window.CONTENT.en = {
           { name: "Git and GitHub", detail: "Pull request flow where every change needed approval from two members before merging." }
         ],
         contribution: "It was my first time as Scrum Master, and leadership came through practice. Early on, I kept clear communication in the backlog about what the client did not want, like rewarding drivers or showing costs, so the team did not waste time on it. With organization around the ceremonies and blockers, the 9 stories shipped within the 3 sprints.",
-        softTags: ["Leadership", "Communication", "Organization"]
+        softSkills: [
+          { name: "Leadership", why: "It was my first time as Scrum Master, in a 7-person team with 5 developers. I had to learn to run the ceremonies and clear blockers out of the way so the team could keep the sprint pace." },
+          { name: "Communication", why: "The client had clear limits: the ranking could not become a reward system, and costs and payments could not appear. I passed this on directly to the team and wrote it into the backlog so nobody built anything outside the agreement." },
+          { name: "Organization", why: "There were 9 stories across 3 three-week sprints, so any delay affected the final delivery. Keeping the backlog and each story's criteria up to date in Jira meant the team always knew what came next." },
+          { name: "Proactivity", why: "During sprints 2 and 3, part of the product role was left uncovered. Instead of waiting, I took that part on: I kept the backlog up to date, reminded the team of what each story required and looked for answers with the professor when the client did not reply." }
+        ],
+        timeline: [
+          { sprint: "Sprint 1", period: "Sep 7 to Sep 27", did: "I assigned the tasks for the first stories, organized the team's ceremonies and, together with the PO, helped with communication with the client.", happened: "Some deliveries started running late. I began following up more closely and reminding the team of what had been agreed for the sprint.", result: "Spreadsheet import, data cleaning and the visual summary delivered. 3 stories done." },
+          { sprint: "Sprint 2", period: "Oct 5 to Oct 25", did: "I kept assigning tasks and running dailies to surface blockers. In this phase, I also started taking care of part of the product responsibilities.", happened: "Some code and process standards stopped being followed, which opened gaps and caused delays. I reinforced what had to be delivered in the sprint to stabilize the pace and proposed a redistribution of responsibilities in the team.", result: "Driver list, availability, monthly ranking and access levels delivered. 4 stories done." },
+          { sprint: "Sprint 3", period: "Nov 2 to Nov 22", did: "I kept the backlog as the reference for what the system should be and followed what each developer had ahead. Since many questions to the client went unanswered, I took them to the professor in charge of the project.", happened: "With absences on the team because of other courses, I used the dailies to bring everyone back to the project and keep deliveries moving.", result: "Spreadsheet export and month-to-month comparison delivered, closing all 9 stories of the project." }
+        ]
       },
       akaer: {
         name: "Aeronautical Standards Platform",
@@ -131,7 +145,11 @@ window.CONTENT.en = {
           { name: "Prototyping in Figma", detail: "Screens designed and validated before development started." }
         ],
         contribution: "I owned the standards request flow. Submitting standards and the confidentiality the system needed were new to the team, and problem solving here started with good communication with the client, understanding what they expected before coding. Through teamwork, I lined up my part with my teammates' every sprint so everything worked together.",
-        softTags: ["Communication", "Problem solving", "Teamwork"]
+        softSkills: [
+          { name: "Communication", why: "Submitting aeronautical standards was new to the whole team. Before coding, I had to understand with the client how standards enter the system and who is allowed to see each one." },
+          { name: "Problem solving", why: "The standards are confidential documents with paid usage rights, so their content could not be copied or captured. That is an unusual requirement for an academic project, so access control had to be planned right in the request flow." },
+          { name: "Teamwork", why: "Five of us worked on the same Next.js codebase, and my flow depended on screens and database work done by my teammates. Every sprint, I lined up with them on what each person was doing so the parts fit together at delivery." }
+        ]
       },
       censo: {
         name: "São José dos Campos Census Analysis",
@@ -154,7 +172,11 @@ window.CONTENT.en = {
           { name: "Web development", detail: "Website in HTML and CSS, with Flask, MySQL and AWS." }
         ],
         contribution: "It was my first project at FATEC and my first contact with Scrum, which called for adaptability. I picked up the sprint pace through teamwork and helped with the communication of the IBGE data, making it easy to understand for non-technical people.",
-        softTags: ["Adaptability", "Teamwork", "Communication"]
+        softSkills: [
+          { name: "Adaptability", why: "It was my first semester at FATEC, and Scrum, sprints and deliveries for a real challenge were all new. I had to get used to that pace quickly, right at the start of the program." },
+          { name: "Teamwork", why: "In a 7-person team, data cleaning, dashboards and the website were built by different people. I learned to follow what my teammates were doing so everything came together at the end of each sprint." },
+          { name: "Communication", why: "The site would be used by residents, city council members and the press, who are not data people. So the focus was showing the numbers simply, with charts and maps that are easy to read." }
+        ]
       },
       text2sql: {
         name: "Inventory Assistant (Text-to-SQL)",
@@ -178,7 +200,11 @@ window.CONTENT.en = {
           { name: "Voice and messaging", detail: "Transcription with Whisper and a Telegram bot with pyTelegramBotAPI." }
         ],
         contribution: "With organization, I built the project in steps, testing each part before putting it all together. When I saw the model sometimes got queries wrong, my problem solving led to a validation that stops the error before it reaches the database. It was continuous learning: I picked up DSPy, GEPA and Whisper along the way.",
-        softTags: ["Organization", "Problem solving", "Continuous learning"]
+        softSkills: [
+          { name: "Organization", why: "The project had 6 steps that depended on each other: API, validation, SELECT-only restriction, optimization, packaging and evaluation. Doing one at a time, with each module kept separate, made errors easier to find and fix." },
+          { name: "Problem solving", why: "I used a small local model, Gemma 3 4B, which sometimes got column names or SQL syntax wrong. To keep that from reaching the database, I built a validation that tests each query on an in-memory database before running it." },
+          { name: "Continuous learning", why: "DSPy, GEPA and Whisper were tools I did not know yet. I learned each one when its step called for it, applying it straight to the project." }
+        ]
       },
       autobots: {
         name: "AutoBots: Customer Management API",
@@ -200,7 +226,10 @@ window.CONTENT.en = {
           { name: "API testing", detail: "Every endpoint tested manually in Insomnia, built with Maven." }
         ],
         contribution: "Before touching the professor's code, I showed adaptability by learning the pattern it followed and keeping the same structure. A bit of simple decision making in a few spots made the four resources consistent and easy to test.",
-        softTags: ["Adaptability", "Decision making"]
+        softSkills: [
+          { name: "Adaptability", why: "The project started from the professor's base code, with its own Repository, Selector and Controller pattern. Instead of writing things my own way, I learned that pattern and followed the same structure for the new resources." },
+          { name: "Decision making", why: "While extending the code, choices came up, such as handling addresses inside the customer or with their own endpoints. I went with their own endpoints and simplified the selectors with JPA's lookup by id, keeping all four resources alike." }
+        ]
       },
       bdnr: {
         name: "Marketplace on four NoSQL databases",
@@ -221,7 +250,10 @@ window.CONTENT.en = {
           { name: "Cloud databases", detail: "MongoDB Atlas, DataStax Astra and Neo4j AuraDB." }
         ],
         contribution: "For organization, I kept the same system across the four exercises and only swapped the database. That made it easy to compare the models, and the continuous learning of each new database went faster.",
-        softTags: ["Organization", "Continuous learning"]
+        softSkills: [
+          { name: "Organization", why: "There were four exercises over the semester, one per database. Keeping the same domain and module structure in all of them meant only the database layer changed from one to the next." },
+          { name: "Continuous learning", why: "Each exercise brought a database with a different paradigm, cloud service and Python driver. I had to learn them one after another, building on what I had done in the previous one." }
+        ]
       }
     }
   },

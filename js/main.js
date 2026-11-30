@@ -250,6 +250,25 @@
     return el("figure", { class: "gallery" }, [img, el("div", { class: "gallery__foot" }, [caption, controls])]);
   }
 
+  function sprintTimeline(items, labels) {
+    return el("section", { class: "skills-detail" }, [
+      el("h3", { class: "detail__title", text: labels.timeline }),
+      el("ol", { class: "sprints" }, items.map((item) =>
+        el("li", { class: "sprints__item" }, [
+          el("p", { class: "sprints__head" }, [
+            el("span", { class: "sprints__name", text: item.sprint }),
+            el("span", { class: "sprints__period", text: item.period })
+          ]),
+          el("dl", { class: "sprints__body" }, [
+            el("div", {}, [el("dt", { text: labels.timelineDid }), el("dd", { text: item.did })]),
+            el("div", {}, [el("dt", { text: labels.timelineHappened }), el("dd", { text: item.happened })]),
+            el("div", {}, [el("dt", { text: labels.timelineResult }), el("dd", { text: item.result })])
+          ])
+        ])
+      ))
+    ]);
+  }
+
   function detailBlock(title, body) {
     return el("section", { class: "detail" }, [el("h3", { class: "detail__title", text: title }), body]);
   }
@@ -290,8 +309,17 @@
       ]),
       el("section", { class: "skills-detail contribution" }, [
         el("h3", { class: "detail__title", text: labels.contribution }),
-        el("p", { class: "contribution__text", text: info.contribution }),
-        el("p", { class: "contribution__tags", text: `${labels.cardSoft}: ${info.softTags.join(" · ")}` })
+        el("p", { class: "contribution__text", text: info.contribution })
+      ]),
+      info.timeline ? sprintTimeline(info.timeline, labels) : null,
+      el("section", { class: "skills-detail" }, [
+        el("h3", { class: "detail__title", text: labels.softSkills }),
+        el("ul", { class: "soft-list" }, info.softSkills.map((skill) =>
+          el("li", { class: "soft-list__item" }, [
+            el("p", { class: "soft-list__name", text: skill.name }),
+            el("p", { class: "soft-list__why", text: skill.why })
+          ])
+        ))
       ]),
       el("section", { class: "skills-detail" }, [
         el("h3", { class: "detail__title", text: labels.hardSkills }),

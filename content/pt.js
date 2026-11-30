@@ -78,8 +78,12 @@ window.CONTENT.pt = {
       repo: "Repositório",
       video: "Vídeo da entrega final",
       hardSkills: "Hard skills aplicadas",
+      timeline: "Linha do tempo do semestre",
+      timelineDid: "O que eu fiz",
+      timelineHappened: "O que aconteceu",
+      timelineResult: "Resultado",
       contribution: "Minha contribuição",
-      cardSoft: "Soft skills",
+      softSkills: "Soft skills desenvolvidas",
       close: "Fechar",
       prev: "Imagem anterior",
       next: "Próxima imagem"
@@ -107,7 +111,17 @@ window.CONTENT.pt = {
           { name: "Git e GitHub", detail: "Fluxo de Pull Requests em que cada mudança precisava da aprovação de dois membros antes de entrar." }
         ],
         contribution: "Foi a minha primeira vez como Scrum Master, e a liderança veio na prática. Logo no começo, mantive uma comunicação clara no backlog sobre o que o cliente não queria, como premiar motoristas ou mostrar custos, e o time não perdeu tempo com isso. Com organização nas cerimônias e nos impedimentos, as 9 histórias saíram dentro das 3 sprints.",
-        softTags: ["Liderança", "Comunicação", "Organização"]
+        softSkills: [
+          { name: "Liderança", why: "Era a minha primeira vez como Scrum Master, em um time de 7 pessoas com 5 desenvolvedores. Precisei aprender a conduzir as cerimônias e a tirar os impedimentos do caminho para o time seguir no ritmo das sprints." },
+          { name: "Comunicação", why: "O cliente tinha limites claros: o ranking não podia virar premiação, e custos e pagamentos não podiam aparecer. Passei isso de forma direta para o time e deixei escrito no backlog, para ninguém construir algo fora do combinado." },
+          { name: "Organização", why: "Eram 9 histórias divididas em 3 sprints de 3 semanas, então qualquer atraso afetava a entrega final. Manter o backlog e os critérios de cada história em dia no Jira fez o time saber sempre o que vinha a seguir." },
+          { name: "Proatividade", why: "Durante as sprints 2 e 3, parte do papel de produto ficou descoberta. Em vez de esperar, assumi essa parte: mantive o backlog atualizado, relembrei o time do que cada história pedia e busquei respostas com o professor quando o cliente não retornava." }
+        ],
+        timeline: [
+          { sprint: "Sprint 1", period: "07/09 a 27/09", did: "Distribuí as tasks das primeiras histórias, organizei as cerimônias do time e, junto com o PO, ajudei na comunicação com o cliente.", happened: "Algumas entregas começaram a atrasar. Passei a acompanhar mais de perto e a relembrar o time do que estava combinado para a sprint.", result: "Importação da planilha, tratamento dos dados e resumo visual entregues. 3 histórias concluídas." },
+          { sprint: "Sprint 2", period: "05/10 a 25/10", did: "Segui com a distribuição das tasks e com as dailys para levantar impedimentos. Nessa fase, também passei a cuidar de parte das responsabilidades de produto.", happened: "Alguns padrões de código e de processo deixaram de ser seguidos, o que abriu brechas e gerou atrasos. Reforcei o que precisava ser entregue na sprint para estabilizar o ritmo e propus uma redistribuição de responsabilidades no time.", result: "Lista de motoristas, disponibilidade, ranking mensal e níveis de acesso entregues. 4 histórias concluídas." },
+          { sprint: "Sprint 3", period: "02/11 a 22/11", did: "Mantive o backlog como referência do que o sistema devia ser e acompanhei o que cada dev tinha pela frente. Como muitas perguntas ao cliente ficaram sem resposta, levei as dúvidas ao professor responsável pelo projeto.", happened: "Com faltas no time por causa das outras disciplinas, usei as dailys para trazer todos de volta ao projeto e manter as entregas andando.", result: "Exportação em planilha e comparação entre meses entregues, fechando as 9 histórias do projeto." }
+        ]
       },
       akaer: {
         name: "Plataforma de Normas Aeronáuticas",
@@ -131,7 +145,11 @@ window.CONTENT.pt = {
           { name: "Prototipação no Figma", detail: "Telas desenhadas e validadas antes de começar o desenvolvimento." }
         ],
         contribution: "Fiquei com o fluxo de solicitação de normas. O envio das normas e a confidencialidade que o sistema precisava ter eram novidade para o time, e a resolução de problemas começou por uma boa comunicação com o cliente, entendendo o que ele esperava antes de programar. No trabalho em equipe, alinhei a minha parte com a dos colegas a cada sprint para tudo funcionar junto.",
-        softTags: ["Comunicação", "Resolução de problemas", "Trabalho em equipe"]
+        softSkills: [
+          { name: "Comunicação", why: "O envio de normas aeronáuticas era um assunto novo para todo o time. Antes de programar, precisei entender com o cliente como as normas chegam ao sistema e quem pode ver cada uma." },
+          { name: "Resolução de problemas", why: "As normas são documentos confidenciais, com direitos de uso pagos, então o conteúdo não podia ser copiado nem capturado. É um requisito pouco comum em projeto acadêmico, e por isso o controle de acesso precisou ser pensado já no fluxo de solicitação." },
+          { name: "Trabalho em equipe", why: "Éramos 5 pessoas no mesmo código em Next.js, e o meu fluxo dependia das telas e do banco feitos pelos colegas. A cada sprint, alinhei com eles o que cada um estava fazendo para as partes se encaixarem na entrega." }
+        ]
       },
       censo: {
         name: "Análise do Censo de São José dos Campos",
@@ -154,7 +172,11 @@ window.CONTENT.pt = {
           { name: "Desenvolvimento web", detail: "Site em HTML e CSS, com Flask, MySQL e AWS." }
         ],
         contribution: "Foi o meu primeiro projeto na FATEC e o meu primeiro contato com Scrum, o que pediu adaptabilidade. Fui pegando o ritmo das sprints no trabalho em equipe e ajudei na comunicação dos dados do IBGE, deixando tudo fácil de entender para quem não é da área.",
-        softTags: ["Adaptabilidade", "Trabalho em equipe", "Comunicação"]
+        softSkills: [
+          { name: "Adaptabilidade", why: "Era o meu primeiro semestre na FATEC, e Scrum, sprints e entregas para um desafio real eram novidade. Precisei me acostumar rápido com esse ritmo logo no começo do curso." },
+          { name: "Trabalho em equipe", why: "Em um time de 7 pessoas, o tratamento dos dados, os painéis e o site eram feitos por pessoas diferentes. Aprendi a acompanhar o que os colegas estavam fazendo para tudo se juntar no fim de cada sprint." },
+          { name: "Comunicação", why: "O site seria usado por moradores, vereadores e imprensa, que não são da área de dados. Por isso, a preocupação era mostrar os números de um jeito simples, com gráficos e mapas fáceis de ler." }
+        ]
       },
       text2sql: {
         name: "Assistente de Estoque (Text-to-SQL)",
@@ -178,7 +200,11 @@ window.CONTENT.pt = {
           { name: "Voz e mensageria", detail: "Transcrição com Whisper e bot de Telegram com pyTelegramBotAPI." }
         ],
         contribution: "Com organização, construí o projeto em etapas, testando cada parte antes de juntar tudo. Quando vi que o modelo às vezes errava as consultas, entrou a resolução de problemas: criei uma validação que barra o erro antes de chegar ao banco. Foi um aprendizado contínuo: DSPy, GEPA e Whisper eu aprendi no caminho.",
-        softTags: ["Organização", "Resolução de problemas", "Aprendizado contínuo"]
+        softSkills: [
+          { name: "Organização", why: "O projeto tinha 6 etapas que dependiam umas das outras: API, validação, restrição a SELECT, otimização, encapsulamento e avaliação. Fazer uma de cada vez, com cada módulo separado, deixou mais fácil achar e corrigir os erros." },
+          { name: "Resolução de problemas", why: "Usei um modelo local pequeno, o Gemma 3 4B, que às vezes errava nomes de colunas ou a sintaxe do SQL. Para isso não chegar ao banco, criei uma validação que testa cada consulta em um banco em memória antes de executar." },
+          { name: "Aprendizado contínuo", why: "DSPy, GEPA e Whisper eram ferramentas que eu ainda não conhecia. Aprendi cada uma quando a etapa pedia, aplicando direto no projeto." }
+        ]
       },
       autobots: {
         name: "AutoBots: API de Gestão de Clientes",
@@ -200,7 +226,10 @@ window.CONTENT.pt = {
           { name: "Testes de API", detail: "Cada endpoint testado manualmente no Insomnia, com build pelo Maven." }
         ],
         contribution: "Antes de mexer no código do professor, tive a adaptabilidade de entender o padrão que ele seguia e manter a mesma estrutura. Com uma tomada de decisão simples em alguns pontos, os quatro recursos ficaram consistentes e fáceis de testar.",
-        softTags: ["Adaptabilidade", "Tomada de decisão"]
+        softSkills: [
+          { name: "Adaptabilidade", why: "O projeto começou de um código-base do professor, com um padrão próprio de Repositório, Selecionador e Controle. Em vez de escrever do meu jeito, entendi esse padrão e segui a mesma estrutura nos novos recursos." },
+          { name: "Tomada de decisão", why: "Ao estender o código, surgiram escolhas, como tratar o endereço junto do cliente ou com endpoints próprios. Optei pelos endpoints próprios e simplifiquei os selecionadores com a busca por id do JPA, deixando os quatro recursos iguais entre si." }
+        ]
       },
       bdnr: {
         name: "Mercado Livre em quatro bancos NoSQL",
@@ -221,7 +250,10 @@ window.CONTENT.pt = {
           { name: "Bancos em nuvem", detail: "MongoDB Atlas, DataStax Astra e Neo4j AuraDB." }
         ],
         contribution: "Por organização, mantive o mesmo sistema nos quatro exercícios e troquei só o banco. Assim ficou fácil comparar os modelos, e o aprendizado contínuo de cada banco novo foi mais rápido.",
-        softTags: ["Organização", "Aprendizado contínuo"]
+        softSkills: [
+          { name: "Organização", why: "Foram quatro exercícios ao longo do semestre, um para cada banco. Manter o mesmo domínio e a mesma estrutura de módulos em todos fez com que só a camada de banco mudasse de um para o outro." },
+          { name: "Aprendizado contínuo", why: "Cada exercício trazia um banco com outro paradigma, outro serviço de nuvem e outro driver em Python. Precisei aprender um atrás do outro, aproveitando o que já tinha feito no anterior." }
+        ]
       }
     }
   },
